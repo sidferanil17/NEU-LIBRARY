@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "neu-logo",
+      "description": "NEU Institutional Logo",
+      "imageUrl": "https://scontent.fmnl22-1.fna.fbcdn.net/v/t39.30808-6/587748546_122156030186743934_2851142283168601511_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeFT0Uwl_K1d5YnMEtBzrVMKaPDH8DoECgpo8MfwOgQKCp0DAx0MZ5x6WFPYkTFRvXWRPe6Dv0Qtn7C6cwcLfYSE&_nc_ohc=_lRtZ7q0vb0Q7kNvwG7D1rY&_nc_ohc=_lRtZ7q0vb0Q7kNvwG7D1rY&_nc_oc=AdqX3Qwpj6mdk9b8SzD1jww40d-9d-uZs34XNEhvhYSL1sIe-asUo1dyCT_cDcRogpU&_nc_zt=23&_nc_ht=scontent.fmnl22-1.fna&_nc_gid=0c9ah3gH98DCvEdy0I2yQQ&_nc_ss=7a30f&oh=00_AfzF7fUUmnWaGkZ3ItzNoqhpIAZMhPxKev9itph8ELNqmw&oe=69C43AF5",
+      "imageHint": "college logo"
+    },
+    {
+      "id": "neu-campus-bg",
+      "description": "NEU Library Main Entrance",
+      "imageUrl": "https://preview.redd.it/new-era-university-library-v0-hxjfszc8lcnd1.jpeg?auto=webp&s=ad14d3c4d555e3d97967d6336db3961b3009300e",
+      "imageHint": "library building"
+    }
+  ]
+}

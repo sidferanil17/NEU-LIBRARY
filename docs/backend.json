@@ -1,0 +1,52 @@
+
+{
+  "entities": {
+    "LibrarySettings": {
+      "title": "LibrarySettings",
+      "description": "Global settings for the library access portal.",
+      "type": "object",
+      "properties": {
+        "libraryStatus": {
+          "type": "string",
+          "enum": [
+            "Open",
+            "Blocked"
+          ],
+          "description": "Current status of library access."
+        }
+      },
+      "required": [
+        "libraryStatus"
+      ]
+    },
+    "VisitLog": {
+      "title": "VisitLog",
+      "description": "Record of a student library entry.",
+      "type": "object",
+      "properties": {
+        "studentId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "college": { "type": "string" },
+        "yearLevel": { "type": "string" },
+        "purpose": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["studentId", "studentName", "college", "purpose", "timestamp"]
+    }
+  },
+  "auth": {
+    "providers": [
+      "google.com"
+    ]
+  },
+  "firestore": {
+    "/settings/library": {
+      "schema": "LibrarySettings",
+      "description": "The global library status document."
+    },
+    "/visits": {
+      "schema": "VisitLog",
+      "description": "Collection of institutional entry logs."
+    }
+  }
+}
